@@ -33,6 +33,7 @@ The project follows a few main steps:
 
 ## Project Structure :)
 
+```text
 CSPC_Capstone_Code-gen-z_Project/
 |
 |-- data/
@@ -62,6 +63,7 @@ CSPC_Capstone_Code-gen-z_Project/
 |-- environment.yml
 |-- LICENSE
 +-- README.md
+```
 
 ## Technologies Used :)
 
