@@ -1,0 +1,4 @@
+test,statistic,p
+Spearman rho (wc vs strength),-0.6901150446094279,1.5395794260172902e-60
+Shapiro-Wilk (exp. residuals),0.9871454217132122,0.0009267697747534743
+Mann-Whitney low vs high wc,37220.5,6.693646104739875e-35
